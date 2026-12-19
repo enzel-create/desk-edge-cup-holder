@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite this software when using the code. See LICENSING.md for the separate terms for data and models."
+type: software
+title: "Desk-edge cup holder — structural optimization and time-dependent analysis software"
+version: "1.0.0"
+authors:
+  - family-names: Li
+    given-names: Enze
+    affiliation: Independent Researcher
+    orcid: "https://orcid.org/0009-0000-7743-1878"
+license: MIT
+keywords:
+  - finite element analysis
+  - structural optimization
+  - 3D printing
+  - SIMP
+  - BESO
